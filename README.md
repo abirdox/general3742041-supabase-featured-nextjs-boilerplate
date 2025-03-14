@@ -44,3 +44,40 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 1. Initiate nextJS
 
 `npx create-next-app@latest`
+
+2. Install necessary package
+
+`npm install -g sass`
+
+`npm install @supabase/supabase-js`
+
+`npm install rsuite --save`
+
+`npm install primereact`
+
+`npm install formik --save`
+
+`npm i yup`
+
+`npm install @reduxjs/toolkit`
+
+`npm install react-redux`
+
+`npm i redux-persist`
+
+`npm i redux-thunk`
+
+`npm i react-toastify`
+
+`npm i react-confirm-alert`
+
+`npm install react-icons --save`
+
+2. initiate file structure
+
+components
+
+features
+
+views
+
