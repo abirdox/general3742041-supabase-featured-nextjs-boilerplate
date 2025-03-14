@@ -10,13 +10,12 @@ export function AuthWrapper({ children }: { children: React.ReactNode }) {
     const router = useRouter()
     const authorized = useSelector((state: RootState) => state.auth.authorized)
     useEffect(() => {
-        // !authorized && router.push('/signin', { scroll: false })
+        !authorized && router.push('/signin', { scroll: false })
     }, [authorized])
 
     return (
         <>
-            {/* {authorized && children} */}
-            {children}
+            {authorized && children}
         </>
     )
 }
