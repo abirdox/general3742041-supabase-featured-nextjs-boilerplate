@@ -53,6 +53,8 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 `npm install rsuite --save`
 
+`npm i @rsuite/icons`
+
 `npm install primereact`
 
 `npm install formik --save`
@@ -72,6 +74,8 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 `npm i react-confirm-alert`
 
 `npm install react-icons --save`
+
+3. Redux Initiated for basic app and auth reducer
 
 2. initiate file structure
 
